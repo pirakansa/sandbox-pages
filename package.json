@@ -24,7 +24,7 @@
     "react-dom": "^19.1.0",
     "react-force-graph-2d": "^1.27.1",
     "react-router-dom": "^7.18.7",
-    "ua-parser-js": "^2.0.10",
+    "ua-parser-js": "^2.0.11",
     "uuid": "^14.0.0"
   },
   "devDependencies": {
